@@ -11,10 +11,10 @@ jobs:
       - name: Extract zip into arena
         run: |
           set -eux
-          unzip -l bobo-arena-web.zip
+          unzip -l bobo-arena-web-fontfix.zip
           rm -rf /tmp/extract arena
           mkdir -p /tmp/extract arena
-          unzip -o bobo-arena-web.zip -d /tmp/extract
+          unzip -o bobo-arena-web-fontfix.zip -d /tmp/extract
           python3 - <<'PY'
           import shutil, pathlib
           root = pathlib.Path('/tmp/extract')
